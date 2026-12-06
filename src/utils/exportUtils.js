@@ -174,9 +174,14 @@ function processTable(tableEl) {
   });
 
   if (rows.length === 0) return null;
+  const border = { style: BorderStyle.SINGLE, size: 4, color: 'auto' };
   return new Table({
     rows,
     width: { size: 100, type: WidthType.PERCENTAGE },
+    borders: {
+      top: border, bottom: border, left: border, right: border,
+      insideHorizontal: border, insideVertical: border,
+    },
   });
 }
 
